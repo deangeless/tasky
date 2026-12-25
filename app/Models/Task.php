@@ -1,0 +1,38 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Task extends Model
+{
+    
+    protected $fillable = [
+        'title',
+        'description',
+        'completed',
+        'due_date'
+    ];
+
+    protected function casts(): array
+    {
+        return[
+            'completed' => 'boolean',
+            'due_date' => 'date',
+        ];
+    }
+
+    public function isCompleted(): bool
+    {
+        return $this->completed;
+    }
+
+    public function markAsCompleted(): void
+    {
+        $this->update([
+            'completed' => true,
+        ]);
+    }
+
+
+}
