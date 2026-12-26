@@ -12,8 +12,10 @@
             </p>
         </div>
         <button type="button" class="btn btn-dark">
-            <i class="bi bi-plus-lg me-2"></i>
-            Nueva tarea
+            <a href="{{ url('/tasks/create') }}" class="btn btn-dark">
+                <i class="bi bi-plus-lg me-2"></i>
+                Nueva tarea
+            </a>
         </button>
     </div>
 

@@ -22,12 +22,12 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container">
 
-            <a class="navbar-brand" href="{{ url('/tasks') }}">
+            <a class="navbar-brand" href="{{ url('/') }}">
                 <img src="{{ asset('images/tasky-white.svg') }}" alt="Tasky" height="35">
             </a>
 
             <div class="navbar-nav gap-2">
-                <a class="nav-link fw-semibold rounded px-3 py-2" href="{{ url('/tasks') }}">
+                <a class="nav-link fw-semibold rounded px-3 py-2" href="{{ url('/') }}">
                     Mis tareas
                 </a>
 

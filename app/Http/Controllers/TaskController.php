@@ -24,7 +24,7 @@ class TaskController extends Controller
      */
     public function create()
     {
-        //
+        return view('tasks.create');
     }
 
     /**
@@ -40,7 +40,8 @@ class TaskController extends Controller
         ], [
             'title.required' => 'Debes agregar un titulo.',
             'title.max' => 'El titulo debe ser de maximo 30 caracteres.',
-            'description.max' => 'La descripción debe ser de 255 caracteres o menos.'
+            'description.max' => 'La descripción debe ser de 255 caracteres o menos.',
+            'due_date.after_or_equal' => 'La fecha debe ser igual o posterior a hoy'
         ]);
 
 
