@@ -50,7 +50,8 @@
 
                                     <div class="d-flex gap-2">
                                         <a href="{{ url('/tasks/' . $task->id . '/edit') }}"
-                                            class="btn btn-outline-primary btn-sm">
+                                            class="btn btn-outline-primary btn-sm"
+                                            title="editar">
                                             <i class="bi bi-pencil me-1"></i>
                                         </a>
 
@@ -59,7 +60,7 @@
 
                                             @csrf
                                             @method('DELETE')
-                                            <button type="submit" class="btn btn-outline-danger btn-sm">
+                                            <button type="submit" class="btn btn-outline-danger btn-sm" title="eliminar">
                                                 <i class="bi bi-trash me-1"></i>
                                             </button>
 
