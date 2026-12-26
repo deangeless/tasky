@@ -101,4 +101,17 @@ class TaskController extends Controller
         return redirect('/')->with('success', 'Tarea actualizada');
 
     }
+
+    public function toggleCompleted(Task $task)
+    {
+        if($task->isCompleted()){
+            $task->markAsPending();
+        } else{
+            $task->markAsCompleted();
+        }
+
+        return redirect('/');
+
+    }
+
 }

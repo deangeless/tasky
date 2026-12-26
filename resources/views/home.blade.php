@@ -50,8 +50,7 @@
 
                                     <div class="d-flex gap-2">
                                         <a href="{{ url('/tasks/' . $task->id . '/edit') }}"
-                                            class="btn btn-outline-primary btn-sm"
-                                            title="editar">
+                                            class="btn btn-outline-primary btn-sm" title="editar">
                                             <i class="bi bi-pencil me-1"></i>
                                         </a>
 
@@ -65,6 +64,17 @@
                                             </button>
 
                                         </form>
+
+                                        <form method="POST" action="{{ url('/tasks/' . $task->id . '/toggle') }}">
+                                            @csrf
+                                            @method('PATCH')
+                                            <button type="submit" class="btn btn-outline-success btn-sm"
+                                                title="{{ $task->isCompleted() ? 'Marcar pendiente' : 'Marcar completada' }}">
+                                                <i
+                                                    class="bi {{ $task->isCompleted() ? 'bi-arrow-counterclockwise' : 'bi-check-lg' }}"></i>
+                                            </button>
+                                        </form>
+
                                     </div>
                                 </div>
                             </div>

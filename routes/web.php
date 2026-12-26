@@ -12,6 +12,7 @@ Route::get('/tasks/create', [TaskController::class, 'create']);
 Route::get('/tasks/{task}/edit', [TaskController::class, 'edit']);
 Route::put('/tasks/{task}', [TaskController::class, 'update']);
 Route::delete('/tasks/{task}', [TaskController::class, 'destroy']);
+Route::patch('/tasks/{task}/toggle', [TaskController::class, 'toggleCompleted']);
 
 //No se hace uso de Routes:resource por cuestiones de aprendizaje
 

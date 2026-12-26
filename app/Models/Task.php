@@ -34,5 +34,12 @@ class Task extends Model
         ]);
     }
 
+    public function markAsPending(): void
+    {
+        $this->update([
+            'completed' => false,
+        ]);
+    }
+
 
 }
