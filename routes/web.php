@@ -10,7 +10,7 @@ Route::get('/', [TaskController::class, 'index']);
 Route::post('/tasks', [TaskController::class, 'store']);
 Route::get('/tasks/{task}/edit', [TaskController::class, 'edit']);
 Route::put('/tasks/{task}', [TaskController::class, 'update']);
-Route::delete('/task/{task}', [TaskController::class, 'destroy']);
+Route::delete('/tasks/{task}', [TaskController::class, 'destroy']);
 
 //No se hace uso de Routes:resource por cuestiones de aprendizaje
 
